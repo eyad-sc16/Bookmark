@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="./output.css">
+  <script defer src="./script.js"></script>
+  <title>Bookmark - Home page</title>
+</head>
+
+<body>
+  <!-- Header -->
+  <header>
+    <nav class="container flex items-center justify-between p-4 py-12 mx-auto" aria-label="Primary navigation">
+      <a href="#" class="z-50" aria-label="Bookmark home">
+        <img id="mobile-menu-logo" src="./images/logo-bookmark.svg" alt="Bookmark">
+      </a>
+
+      <button id="mobile-menu-button" type="button"
+        class="relative z-50 flex flex-col items-center justify-between w-6 h-4 cursor-pointer md:hidden"
+        aria-controls="mobile-menu" aria-expanded="false" aria-label="Open navigation menu">
+        <span class="menu-line w-6 h-1 bg-very-dark-blue transition-all duration-300"></span>
+        <span class="menu-line w-6 h-1 bg-very-dark-blue transition-all duration-300"></span>
+        <span class="menu-line w-6 h-1 bg-very-dark-blue transition-all duration-300"></span>
+      </button>
+
+      <div class="items-center justify-center hidden gap-9 md:flex">
+        <ul class="flex items-center justify-center gap-8">
+          <li><a class="text-lg tracking-widest text-gray-400 uppercase hover:text-soft-red" href="#features">Features</a></li>
+          <li><a class="text-lg tracking-widest text-gray-400 uppercase hover:text-soft-red" href="#download">Download</a></li>
+          <li><a class="text-lg tracking-widest text-gray-400 uppercase hover:text-soft-red" href="#questions">FAQ</a></li>
+        </ul>
+        <a class="px-8 py-2 text-white uppercase border-2 rounded-lg cursor-pointer bg-soft-red hover:bg-white border-soft-red hover:text-soft-red"
+          href="#">Login</a>
+      </div>
+    </nav>
+
+    <div id="mobile-menu"
+      class="fixed inset-0 z-40 invisible px-8 pt-28 pb-10 text-white transition-opacity duration-300 opacity-0 bg-very-dark-blue/95 md:hidden"
+      aria-hidden="true">
+      <div class="container flex flex-col items-center justify-between h-full mx-auto">
+        <ul class="flex flex-col items-center w-full max-w-sm text-xl tracking-widest text-center uppercase">
+          <li class="w-full border-t border-gray-400/40"><a class="block py-5" href="#features">Features</a></li>
+          <li class="w-full border-t border-gray-400/40"><a class="block py-5" href="#download">Download</a></li>
+          <li class="w-full border-t border-b border-gray-400/40"><a class="block py-5" href="#questions">FAQ</a></li>
+          <li class="w-full pt-6">
+            <a class="block w-full py-3 border-2 border-white rounded-lg" href="#">Login</a>
+          </li>
+        </ul>
+
+        <div class="flex items-center justify-center gap-10">
+          <img src="./images/icon-facebook.svg" alt="Facebook">
+          <img src="./images/icon-twitter.svg" alt="Twitter">
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+
+  <section id="hero" class="relative">
+    <div class="absolute bottom-0 right-0 hidden w-1/3 rounded-l-full h-72 bg-soft-blue lg:block"></div>
+    <!-- global container -->
+    <div class="container flex flex-col-reverse items-center justify-between p-4 mx-auto lg:flex-row ">
+      <!-- hero text -->
+      <div class="flex flex-col items-center gap-8 lg:w-1/2 lg:items-start">
+
+        <h1 class="mb-3 text-3xl font-bold lg:text-6xl">A Simple Bookmark Manager</h1>
+        <p class="max-w-sm text-lg text-center text-gray-400 md:max-w-md lg:text-start font-Rubik lg:text-2xl">A clean
+          and simple
+          interface to
+          organize
+          your
+          favourite
+          websites. Open a new browser
+          tab and see your sites
+          load
+          instantly. Try it for free.</p>
+
+        <div class="flex items-center justify-center gap-5">
+          <a href="#"
+            class="p-4 px-4 font-semibold text-white border-2 rounded-sm shadow-lg hover:text-soft-blue hover:bg-white border-soft-blue font-Rubik bg-soft-blue">Go
+            It On
+            Chrome</a>
+          <a href="#"
+            class="p-4 px-4 font-semibold bg-gray-300 border-2 border-gray-300 rounded-sm shadow-lg font-Rubik hover:bg-white">Go
+            It On
+            Firefox</a>
+        </div>
+
+      </div>
+      <!-- hero image -->
+      <div class="z-10 w-full px-0 md:px-8 lg:px-0 lg:w-1/2">
+        <img src="./images/illustration-hero.svg" class="w-full" alt="">
+      </div>
+    </div>
+
+  </section>
+  <!-- Features Intro -->
+  <section id="features">
+    <!-- Global container -->
+    <div class="container flex flex-col items-center justify-center gap-5 py-12 mx-auto">
+      <!-- feature text -->
+      <h2 class="text-4xl font-bold font-Rubik">Features</h2>
+      <p class="max-w-md text-center text-gray-400 font-Rubik">Our aim is to make
+        it quick and easy for you to access your favourite websites. Your bookmarks sync between your devices
+        so you can access them on the go.</p>
+    </div>
+  </section>
+
+  <!-- Feature Tabs -->
+  <section id="tabs" class="relative mb-20">
+    <!-- blue box -->
+
+    <div class="absolute left-0 hidden rounded-r-full min-w-1/3 -bottom-18 h-72 bg-soft-blue lg:block"></div>
+
+    <!-- global container -->
+    <div class="container flex flex-col items-center gap-12 px-6 mx-auto">
+      <!-- Tab Buttons -->
+      <div id="tabs-btn-container"
+        class="flex flex-col items-center justify-center w-full max-w-xl md:border-gray-300 md:border-b-2 md:border-none md:flex-row ">
+
+        <div data-id="1"
+          class="w-full py-5 text-center text-gray-600 border-b border-gray-400 cursor-pointer font-Rubik active-tab tab-btn hover:text-soft-red">
+          <p>Simple Bookmarking</p>
+        </div>
+        <div data-id="2"
+          class="w-full py-5 text-center text-gray-600 border-b border-gray-400 cursor-pointer font-Rubik tab-btn hover:text-soft-red">
+          <p>Speedy Searching</p>
+        </div>
+        <div data-id="3"
+          class="w-full py-5 text-center text-gray-600 border-b border-gray-400 cursor-pointer font-Rubik tab-btn hover:text-soft-red">
+          <p>Easy Sharing</p>
+        </div>
+      </div>
+
+      <!-- Tab Panels -->
+      <div>
+        <!-- tab 1 -->
+        <div
+          class="flex flex-col items-center justify-center md:items-start md:flex-row tabs tab-1 lg:gap-28 md:gap-14 ">
+          <!-- tab image -->
+          <div class="z-50 w-full md:w-1/2">
+            <img class="w-full " src="./images/illustration-features-tab-1.svg" alt="">
+          </div>
+          <!-- tab text -->
+          <div class="flex flex-col items-center gap-6 mt-12 md:items-start md:w-1/2 md:m-0">
+            <h2 class="mb-3 text-3xl font-bold font-Rubik">Bookmark in one click</h2>
+            <p class="max-w-md text-center text-gray-400 md:text-start font-Rubik">Organize your bookmarks however you
+              like. Our
+              simple drag-and-drop interface gives you complete control over how you
+              manage your favourite sites.</p>
+            <button class="p-2 px-6 font-bold text-white rounded-md bg-soft-blue font-Rubik lg:mt-5">More Info</button>
+          </div>
+        </div>
+        <!-- tab 2 -->
+        <div
+          class="flex flex-col items-center justify-center hidden md:items-start md:flex-row tabs tab-2 lg:gap-28 md:gap-14 ">
+          <!-- tab image -->
+          <div class="z-50 w-full md:w-1/2">
+            <img class="w-full " src="./images/illustration-features-tab-2.svg" alt="">
+          </div>
+          <!-- tab text -->
+          <div class="flex flex-col items-center gap-6 mt-12 md:items-start md:w-1/2 md:m-0 ">
+            <h2 class="mb-3 text-3xl font-bold font-Rubik">Intelligent search</h2>
+            <p class="max-w-md text-center text-gray-400 md:text-start font-Rubik">Our powerful search feature will help
+              you find saved sites in no time at all. No need to trawl through all of your
+              bookmarks.</p>
+            <button class="p-2 px-6 font-bold text-white rounded-md bg-soft-blue font-Rubik lg:mt-5">More Info</button>
+          </div>
+        </div>
+        <!-- tab 3 -->
+        <div
+          class="flex flex-col items-center justify-center hidden md:items-start md:flex-row tabs tab-3 lg:gap-28 md:gap-14">
+          <!-- tab image -->
+          <div class="z-50 w-full md:w-1/2">
+            <img class="w-full " src="./images/illustration-features-tab-3.svg" alt="">
+          </div>
+          <!-- tab text -->
+          <div class="flex flex-col items-center gap-6 mt-12 md:items-start md:w-1/2 md:m-0">
+            <h2 class="mb-3 text-3xl font-bold font-Rubik">Share your bookmarks</h2>
+            <p class="max-w-md text-center text-gray-400 md:text-start font-Rubik">Easily share your bookmarks and
+              collections with others. Create a shareable a link that you can send at the click of a
+              button.</p>
+            <button class="p-2 px-6 font-bold text-white rounded-md bg-soft-blue font-Rubik lg:mt-5">More Info</button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Download Section -->
+
+  <section id="download">
+    <div class="container flex flex-col items-center gap-4 mx-auto my-5 ">
+      <h2 class="text-3xl font-bold font-Rubik md:text-4xl">Download the extension</h2>
+      <p class="max-w-md text-center text-gray-400 md:max-w-lg font-Rubik ">We've got more browsers in the pipeline.
+        Please do let us know if you've got a favourite you'd like us to prioritize.</p>
+    </div>
+  </section>
+
+
+  <!-- Browser Extensions -->
+  <section id="extension" class="py-20">
+    <div class="container flex flex-col items-center justify-center max-w-5xl p-10 mx-auto gap-y-16 gap-x-7 md:flex-row">
+      <!-- Chrome -->
+      <article class="extension-card relative">
+        <div class="extension-card-content">
+          <img class="mb-6" src="./images/logo-chrome.svg" alt="Chrome">
+          <h3 class="text-xl font-bold font-Rubik">Add to Chrome</h3>
+          <p class="text-center text-gray-400 font-Rubik">Minimum Version 62</p>
+        </div>
+        <a class="w-full p-4 py-3 text-center text-white duration-300 border-2 rounded-lg hover:text-soft-blue font-Rubik border-soft-blue hover:bg-white bg-soft-blue"
+          href="#">Add & Install
+          Extension</a>
+      </article>
+
+      <!-- Firefox -->
+      <article class="extension-card relative md:top-5">
+        <div class="extension-card-content">
+          <img class="mb-6" src="./images/logo-firefox.svg" alt="Firefox">
+          <h3 class="text-xl font-bold font-Rubik">Add to Firefox</h3>
+          <p class="text-center text-gray-400 font-Rubik">Minimum Version 55</p>
+        </div>
+        <a class="w-full p-4 py-3 text-center text-white duration-300 border-2 rounded-lg hover:text-soft-blue font-Rubik border-soft-blue hover:bg-white bg-soft-blue"
+          href="#">Add & Install
+          Extension</a>
+      </article>
+
+      <!-- Opera -->
+      <article class="extension-card relative md:top-9">
+        <div class="extension-card-content">
+          <img class="mb-6" src="./images/logo-opera.svg" alt="Opera">
+          <h3 class="text-xl font-bold font-Rubik">Add to Opera</h3>
+          <p class="text-center text-gray-400 font-Rubik">Minimum Version 46</p>
+        </article>
+        <a class="w-full p-4 py-3 text-center text-white duration-300 border-2 rounded-lg hover:text-soft-blue font-Rubik border-soft-blue hover:bg-white bg-soft-blue"
+          href="#">Add & Install
+          Extension</a>
+      </div>
+
+    </div>
+
+
+  </section>
+
+  <!-- FAQ Intro -->
+
+  <section id="questions" class="py-10">
+    <div class="container flex flex-col items-center gap-3 mx-auto">
+      <h2 class="w-full text-3xl font-bold text-center md:text-4xl font-Rubik ">Frequently Asked
+        Questions</h2>
+      <p class="max-w-lg text-center text-gray-900 font-Rubik">Here are some of our FAQs. If you have any other
+        questions you'd
+        like
+        answered please feel free to email us.</p>
+    </div>
+  </section>
+
+  <!-- FAQ Accordion -->
+
+  <section id="questions-tabs">
+
+    <div id="q-global-container" class="container flex flex-col items-center justify-center max-w-3xl px-6 mx-auto ">
+      <!-- questions tab 1 -->
+      <div class="flex flex-col items-center w-full gap-5 border-b border-gray-300 questions-tab ">
+        <button type="button" aria-expanded="false"
+          class="flex items-center justify-between w-full py-4 text-gray-500 cursor-pointer font-Rubik hover:text-soft-red ">What
+          is
+          Bookmark?
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="12">
+            <path fill="none" stroke="currentColor" stroke-width="3" d="M1 1l8 8 8-8"></path>
+          </svg>
+        </button>
+        <div class="hidden pb-3 q-text">
+          <p class="text-gray-400 font-Rubik ">Lorem ipsum dolor sit amet consectetur adipisicing elit. Fugiat, repellat
+            amet doloribus consequuntur eos similique
+            provident tempora voluptates iure quia fuga dicta voluptatibus culpa mollitia recusandae delectus id
+            suscipit labore?</p>
+        </div>
+      </div>
+      <!-- questions tab 2 -->
+      <div class="flex flex-col items-center w-full gap-5 border-b border-gray-300 questions-tab">
+        <button type="button" aria-expanded="false"
+          class="flex items-center justify-between w-full py-4 text-gray-500 cursor-pointer font-Rubik hover:text-soft-red">How
+          can I request a new browser?
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="12">
+            <path fill="none" stroke="currentColor" stroke-width="3" d="M1 1l8 8 8-8"></path>
+          </svg>
+        </button>
+        <div class="hidden pb-3 q-text">
+          <p class="text-gray-400 font-Rubik ">Lorem ipsum dolor sit amet consectetur adipisicing elit. Fugiat, repellat
+            amet doloribus consequuntur eos similique
+            provident tempora voluptates iure quia fuga dicta voluptatibus culpa mollitia recusandae delectus id
+            suscipit labore?</p>
+        </div>
+      </div>
+      <!-- questions tab 3 -->
+      <div class="flex flex-col items-center w-full gap-5 border-b border-gray-300 questions-tab">
+        <button type="button" aria-expanded="false"
+          class="flex items-center justify-between w-full py-4 text-gray-500 cursor-pointer font-Rubik hover:text-soft-red">Is
+          ther a mobile app?
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="12">
+            <path fill="none" stroke="currentColor" stroke-width="3" d="M1 1l8 8 8-8"></path>
+          </svg>
+        </button>
+        <div class="hidden pb-3 q-text">
+          <p class="text-gray-400 font-Rubik ">Lorem ipsum dolor sit amet consectetur adipisicing elit. Fugiat, repellat
+            amet doloribus consequuntur eos similique
+            provident tempora voluptates iure quia fuga dicta voluptatibus culpa mollitia recusandae delectus id
+            suscipit labore?</p>
+        </div>
+      </div>
+      <!-- questions tab 4 -->
+      <div class="flex flex-col items-center w-full gap-5 border-b border-gray-300 questions-tab">
+        <button type="button" aria-expanded="false"
+          class="flex items-center justify-between w-full py-4 text-gray-500 cursor-pointer font-Rubik hover:text-soft-red">What
+          about other Chromium browsers
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="12">
+            <path fill="none" stroke="currentColor" stroke-width="3" d="M1 1l8 8 8-8"></path>
+          </svg>
+        </button>
+        <div class="hidden pb-3 q-text">
+          <p class="text-gray-400 font-Rubik ">Lorem ipsum dolor sit amet consectetur adipisicing elit. Fugiat, repellat
+            amet doloribus consequuntur eos similique
+            provident tempora voluptates iure quia fuga dicta voluptatibus culpa mollitia recusandae delectus id
+            suscipit labore?</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Newsletter -->
+  <section id="stay-up" class="mt-32 bg-soft-blue">
+    <div class="container flex flex-col items-center justify-center gap-6 py-20 mx-auto text-white">
+      <h4 class="text-xl uppercase">35,000+ Already Joined</h4>
+      <h2 class="max-w-md text-3xl font-bold text-center md:text-4xl font-Rubik">Stay up-to-date with what we're doing
+      </h2>
+      <div class="flex flex-col items-center justify-center w-full gap-4 md:flex-row">
+        <input class="p-2.5 px-5 text-black bg-white rounded-lg placeholder:text-gray-400 outline-0 font-Rubik"
+          type="email" aria-label="Email address" placeholder="Enter your email address">
+        <button
+          class="p-3 px-5 font-bold duration-300 rounded-lg cursor-pointer bg-soft-red font-Rubik hover:opacity-85">Contact
+          Us</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+
+  <footer id="footer" class="bg-very-dark-blue">
+    <div class="container flex flex-col items-center gap-12 py-16 mx-auto md:flex-row md:justify-between ">
+      <nav class="flex flex-col items-center gap-7 md:flex-row md:gap-16">
+        <img src="./images/logo-bookmark-footer.svg" alt="Bookmark">
+        <ul class="flex flex-col items-center justify-center gap-12 md:flex-row">
+          <li><a class="footer-link" href="#features">Features</a>
+          </li>
+          <li><a class="footer-link" href="#download">Download</a>
+          </li>
+          <li><a class="footer-link" href="#questions">FAQ</a>
+          </li>
+        </ul>
+      </nav>
+      <div class="flex items-center justify-center gap-9">
+        <a href="#" aria-label="Facebook"><img src="./images/icon-facebook.svg" alt=""></a>
+        <a href="#" aria-label="Twitter"><img src="./images/icon-twitter.svg" alt=""></a>
+      </div>
+    </div>
+  </footer>
+</body>
+
+</html>

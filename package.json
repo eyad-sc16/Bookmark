@@ -1,0 +1,21 @@
+{
+  "name": "fylo-landing-page",
+  "version": "1.0.0",
+  "description": "A responsive Fylo landing page built with Tailwind CSS and Parcel.",
+  "license": "ISC",
+  "author": "Eyad",
+  "type": "commonjs",
+  "scripts": {
+    "build:css": "npx @tailwindcss/cli -i ./index.css -o ./output.css",
+    "watch:css": "npx @tailwindcss/cli -i ./index.css -o ./output.css --watch",
+    "start": "parcel index.html",
+    "build": "npm run build:css && node -e \"require('fs').rmSync('dist', { recursive: true, force: true })\" && parcel build index.html --dist-dir dist --public-url ./"
+  },
+   "dependencies": {
+    "@tailwindcss/cli": "^4.3.5",
+    "tailwindcss": "^4.3.5"
+  },
+  "devDependencies": {
+    "parcel": "^2.16.4"
+  }
+}
