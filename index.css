@@ -92,10 +92,6 @@
     opacity: 1;
   }
 
-  body.mobile-menu-open #mobile-menu-logo {
-    filter: brightness(0) invert(1);
-  }
-
   body.mobile-menu-open .menu-line {
     background-color: white;
   }
