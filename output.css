@@ -727,6 +727,14 @@
     }
   }
 }
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  section[id], footer[id] {
+    scroll-margin-top: 1rem;
+  }
+}
 @layer components {
   .section-container {
     width: 100%;

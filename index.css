@@ -17,6 +17,17 @@
   --animate-border-expand: border-expand 0.2s ease-in-out;
 }
 
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  section[id],
+  footer[id] {
+    scroll-margin-top: 1rem;
+  }
+}
+
 @layer components {
   .section-container {
     @apply container flex flex-col items-center mx-auto;
